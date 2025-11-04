@@ -1,0 +1,7 @@
+# Flutter build files
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+pubspec.lock
